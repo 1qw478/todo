@@ -1,0 +1,15 @@
+{
+  "name": "待办 · 今日清单",
+  "short_name": "待办",
+  "description": "本地优先的待办清单：自然语言添加、优先级、标签、重复任务、离线可用",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
